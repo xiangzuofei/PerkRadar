@@ -19,7 +19,7 @@
   "dependencies": {
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
-    "fast-xml-parser": "^5.12.0",
+    "fast-xml-parser": "^5.12.1",
     "lucide-react": "^1.70.0",
     "next": "15.5.29",
     "radix-ui": "^1.8.1",
