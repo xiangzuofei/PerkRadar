@@ -1,0 +1,16 @@
+{
+  "attemptedAt": "2026-12-05T13:33:02.353Z",
+  "roundStatus": "partial",
+  "sourceHealth": {
+    "ok": 6,
+    "total": 7
+  },
+  "failures": [
+    {
+      "sourceId": "linuxdo",
+      "sourceName": "LINUX DO福利羊毛",
+      "error": "返回内容不是 LINUX DO 福利列表，可能被阻断"
+    }
+  ],
+  "retainedPrevious": false
+}
