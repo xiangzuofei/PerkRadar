@@ -1,0 +1,10 @@
+{
+  "attemptedAt": "2026-12-19T18:41:22.383Z",
+  "roundStatus": "success",
+  "sourceHealth": {
+    "ok": 7,
+    "total": 7
+  },
+  "failures": [],
+  "retainedPrevious": false
+}
